@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Princess Jewelery | Luxury Collection</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&display=swap');
+        :root { --gold: #c5a059; --dark: #111; --light: #fdfaf4; }
+        body { margin: 0; font-family: 'Montserrat', sans-serif; background: #fff; color: var(--dark); overflow-x: hidden; }
+        
+        /* Header */
+        header { padding: 20px; text-align: center; border-bottom: 2px solid var(--gold); background: #fff; position: sticky; top: 0; z-index: 100; }
+        .logo { font-family: 'Playfair Display'; color: var(--gold); font-size: 26px; letter-spacing: 3px; text-transform: uppercase; }
+
+        /* Hero */
+        .hero { background: var(--light); padding: 40px 20px; text-align: center; }
+        .hero h1 { font-family: 'Playfair Display'; color: var(--gold); font-size: 2rem; margin-bottom: 10px; }
+
+        /* Grid */
+        .container { max-width: 1200px; margin: auto; padding: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+        
+        .card { border: 1px solid #eee; background: #fff; transition: 0.3s; text-align: center; }
+        .card:hover { border-color: var(--gold); transform: translateY(-5px); }
+        .card img { width: 100%; height: 350px; object-fit: cover; display: block; background: #fafafa; }
+        
+        .p-info { padding: 20px; }
+        .p-info span { color: var(--gold); font-size: 10px; font-weight: bold; text-transform: uppercase; letter-spacing: 1.5px; }
+        .p-info h3 { font-family: 'Playfair Display'; margin: 10px 0 20px; font-size: 1.2rem; }
+        
+        .btn-wa { display: block; background: var(--gold); color: white; padding: 12px; text-decoration: none; font-weight: bold; font-size: 12px; transition: 0.3s; }
+        .btn-wa:hover { background: #000; }
+
+        /* About Section */
+        .about { background: var(--light); padding: 50px 20px; text-align: center; border-top: 1px solid #eee; margin-top: 40px; }
+        .about-content { max-width: 700px; margin: auto; direction: rtl; line-height: 1.7; }
+        .about-content h2 { color: var(--gold); font-family: 'Playfair Display'; margin-bottom: 20px; }
+
+        /* Footer */
+        footer { background: var(--dark); color: #fff; padding: 40px 20px; text-align: center; }
+        .fb-link { 
+            display: inline-block; margin-top: 15px; color: #fff; 
+            text-decoration: none; border: 1px solid var(--gold); 
+            padding: 8px 20px; font-size: 12px; border-radius: 50px;
+            transition: 0.3s;
+        }
+        .fb-link:hover { background: var(--gold); color: #fff; }
+    </style>
+</head>
+<body>
+
+    <header><div class="logo">Princess Jewelery</div></header>
+
+    <section class="hero">
+        <h1>Élégance & Qualité ✨</h1>
+        <p>L'Acier Inoxydable qui fait la différence</p>
+    </section>
+
+    <div class="container">
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Montre">
+                <div class="p-info">
+                    <span>Montres Luxe</span>
+                    <h3>Montre Royale Gold</h3>
+                    <a href="https://wa.me/21626911290" class="btn-wa">COMMANDER SUR WHATSAPP</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1458867/pexels-photo-1458867.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Bague">
+                <div class="p-info">
+                    <span>Bagues Acier</span>
+                    <h3>Bague Princesse</h3>
+                    <a href="https://wa.me/21626911290" class="btn-wa">COMMANDER SUR WHATSAPP</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1191531/pexels-photo-1191531.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Bracelet">
+                <div class="p-info">
+                    <span>Bracelets</span>
+                    <h3>Gourmette Dorée</h3>
+                    <a href="https://wa.me/21626911290" class="btn-wa">COMMANDER SUR WHATSAPP</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1413420/pexels-photo-1413420.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Boucles">
+                <div class="p-info">
+                    <span>Boucles d'oreilles</span>
+                    <h3>Boucles Chic Gold</h3>
+                    <a href="https://wa.me/21626911290" class="btn-wa">COMMANDER SUR WHATSAPP</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1454171/pexels-photo-1454171.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Collier">
+                <div class="p-info">
+                    <span>Colliers</span>
+                    <h3>Collier Timeless</h3>
+                    <a href="https://wa.me/21626911290" class="btn-wa">COMMANDER SUR WHATSAPP</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="about">
+        <div class="about-content">
+            <h2>قصة Princess Jewelery ✨</h2>
+            <p>نؤمن أن كل امرأة تونسية هي <b>أميرة</b> وتستحق قطعة تبرز جمالها.</p>
+            <p>🔹 <b>الجودة:</b> سلعتنا (Acier Inoxydable) ما تكحالش وما تقشرش.</p>
+            <p>🔹 <b>الخدمة:</b> توصيل سريع لكامل الولايات والدفع عند الاستلام.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>PRINCESS JEWELERY TUNIS</p>
+        <p>📱 +216 26 911 290</p>
+        <a href="https://www.facebook.com/profile.php?id=61583696916674" target="_blank" class="fb-link">Suivez-nous sur Facebook</a>
+    </footer>
+
+</body>
+</html>
